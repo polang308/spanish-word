@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>하루치 스페인어</title>
+<meta name="claude:search" content="Day별 교재에 나온 스페인어 단어를 휴대폰으로 외우는 단어장 앱. 저번 Day 단어를 시험 보고, 이번 Day 단어를 카드와 문제로 익히고, 지난 단어는 간격을 두고 다시 나온다. 뜻 보고 직접 쓰기, 스페인어 고르기, 뜻 고르기 문제가 섞여 나오며 직접 쓰기는 강세 부호까지 채점한다. 살구색 벽과 스페인 타일 번호판 모양의 플래시카드 앱.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="하루치 스페인어"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f7c9ab" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#4a2f22" media="(prefers-color-scheme: dark)">
+<style>
+@font-face{font-family:Alegreya;src:url(alegreya.woff2) format("woff2");font-weight:400 900;font-display:swap;ascent-override:96%;descent-override:30%;line-gap-override:0%}
+:root{color-scheme:light dark;
+--wall:light-dark(#f7c9ab,#4a2f22);--wallink:light-dark(#33190e,#ffe6d6);
+--bg:light-dark(#ffffff,#191512);--card:light-dark(#faf4ef,#26201c);--line:light-dark(#e6d9cf,#40372f);
+--ink:light-dark(#2b1a12,#f5ece4);--sub:light-dark(#75604f,#b8a798);
+--blue:light-dark(#1b49b4,#8fb0ff);--blueink:light-dark(#ffffff,#0f1830);--bluebg:light-dark(#e4ecff,#222e4d);
+--now:light-dark(#fbe0cf,#57392a);
+--ok:light-dark(#0f7a3a,#62d58d);--okbg:light-dark(#dcf5e5,#17351f);--no:light-dark(#b83c2b,#ff9d8c);--nobg:light-dark(#fde8e3,#432520);
+--es:Alegreya,"Iowan Old Style",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+button,input,textarea{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+[hidden]{display:none!important}.es{font-family:var(--es);font-variant-numeric:lining-nums}
+.w{max-width:560px;margin:0 auto;padding-inline:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--wall);color:var(--wallink);padding-top:calc(20px + env(safe-area-inset-top,0px))}
+.top{display:flex;align-items:center;justify-content:space-between;height:44px}
+h1{font-size:22px;line-height:28px;font-weight:800;margin:0;letter-spacing:-.02em}
+.day{display:grid;grid-template-columns:48px auto 48px;justify-content:center;align-items:center;gap:20px;padding-block:14px 26px}
+.day button{width:48px;height:48px;border-radius:50%;background:light-dark(#ffffff8c,#ffffff17);display:flex;align-items:center;justify-content:center}
+.day button:disabled{opacity:.35}.day button svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tile{display:block;width:172px;height:177px;filter:drop-shadow(0 4px 0 light-dark(#d99c78,#2b1910))}
+.frieze{height:24px;background:#fffdf6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Crect width='48' height='2.5' fill='%231b49b4'/%3E%3Crect y='21.5' width='48' height='2.5' fill='%231b49b4'/%3E%3Cpath d='M12 4.5 19.5 12 12 19.5 4.5 12Z' fill='%231b49b4'/%3E%3Cpath d='M12 8.5 15.5 12 12 15.5 8.5 12Z' fill='%23fffdf6'/%3E%3Cpath d='M36 4.5C38 9 39 10 43.500 12 39 14 38 15 36 19.500 34 15 33 14 28.500 12 33 10 34 9 36 4.500Z' fill='%23f0a02c'/%3E%3C/svg%3E") 50% 0/48px 24px repeat-x}
+</style>
+<main id="home">
+<div class="hero"><div class="w">
+  <div class="top"><h1>하루치 스페인어</h1><b id="streak"></b></div>
+  <div class="day"><button id="dp" aria-label="이전 Day"><svg viewBox="0 0 24 24"><path d="M14.500 6l-6 6 6 6"/></svg></button><div id="tile"></div><button id="dn" aria-label="다음 Day"><svg viewBox="0 0 24 24"><path d="M9.500 6l6 6-6 6"/></svg></button></div>
+</div><div class="frieze"></div></div>
+<style>
+.steps{display:grid;gap:10px;padding-top:24px}
+.step{display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;gap:14px;width:100%;min-height:76px;padding:12px 16px;border-radius:18px;background:var(--card);text-align:left}
+.step b{display:block;font-size:17px;line-height:24px;font-weight:700;color:var(--ink)}.step span{display:block;font-size:14px;line-height:20px;color:var(--sub)}
+.step>i{width:36px;height:36px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center}
+.step>i svg{width:20px;height:20px;fill:none;stroke:var(--blueink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.step>em{font-style:normal;font-weight:700;font-size:15px;line-height:22px;color:var(--blue)}
+.step.now{background:var(--now)}.step.now span{color:var(--ink)}.step.now>i{border-color:var(--blue);border-width:3px}
+.step.now>em{background:var(--blue);color:var(--blueink);height:40px;padding:0 16px;border-radius:12px;display:flex;align-items:center}
+.step.done>i{background:var(--blue);border-color:var(--blue)}.step:disabled{cursor:default}.step:disabled b{color:var(--sub)}
+.sec{padding-top:28px}h2{font-size:18px;line-height:26px;margin:0 0 10px;font-weight:700}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--blue);border-radius:5px;transition:width .3s}
+.sub{color:var(--sub);font-size:14px;line-height:21px;margin:8px 0 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.box{background:var(--card);border-radius:18px;padding:16px;text-align:left;display:block}
+.box b{display:block;font-size:28px;line-height:34px}.box span{display:block;font-size:14px;line-height:20px;color:var(--sub)}
+.line{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:8px 14px;margin-top:14px;border:1.5px solid var(--line);border-radius:14px;font-weight:600;font-size:15px;line-height:22px}
+.line:disabled{color:var(--sub)}
+.big{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:8px 16px;border-radius:14px;font-weight:700;font-size:17px;line-height:24px;background:var(--blue);color:var(--blueink)}
+.ghost{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;font-weight:600;font-size:15px;line-height:22px}
+</style>
+<div class="w">
+  <div class="steps" id="steps"><p class="sub">단어를 불러오고 있어요</p></div>
+  <section class="sec"><h2>따로 모아 보기</h2><div class="pair"><button class="box" id="weak"><b id="weakn">0</b><span>자주 틀린 단어</span></button><button class="box" id="saved"><b id="savedn">0</b><span>저장한 단어</span></button></div></section>
+</div>
+</main>
+<style>
+.pg{padding-top:calc(20px + env(safe-area-inset-top,0px))}.pg .top h2{font-size:22px;line-height:30px;margin:0}
+.txt{height:44px;font-weight:700;font-size:15px;color:var(--blue);display:flex;align-items:center}
+#q{width:100%;height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);padding:0 16px;font-size:16px;margin-top:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:12px;scrollbar-width:none;position:relative}
+.chips button{flex:none;height:44px;padding:0 16px;border-radius:22px;background:var(--card);font-size:15px;line-height:22px;font-weight:600;display:flex;align-items:center}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.row{display:flex;align-items:center;border-top:1px solid var(--line)}
+.row>button:first-child{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:14px;text-align:left;min-height:60px;padding-block:10px}
+.row .es{font-size:21px;line-height:28px;font-weight:700}.row .m{font-size:16px;line-height:24px}
+.row .hid{color:transparent;position:relative}.row .hid::after{content:"";position:absolute;left:0;top:50%;height:22px;margin-top:-11px;width:min(100%,96px);border-radius:7px;background:var(--now)}
+.dh{font-size:14px;line-height:20px;font-weight:700;color:var(--sub);padding:18px 0 8px;margin:0}
+.star{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex:none;margin-right:-10px}
+.star svg{width:24px;height:24px;fill:none;stroke:var(--sub);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:#f0a02c;stroke:light-dark(#9a5f0b,#f0a02c)}
+</style>
+<main id="words" class="w pg" hidden>
+  <div class="top"><h2>단어장</h2><button class="txt" id="addw">새 단어 넣기</button></div>
+  <input id="q" type="search" placeholder="스페인어나 뜻으로 찾기" aria-label="단어 찾기" autocomplete="off" autocapitalize="off">
+  <div class="chips" id="wd" role="group" aria-label="Day"></div>
+  <div class="chips" id="wh" role="group" aria-label="가리기" style="padding-top:0"></div>
+  <div id="list"></div><button class="line" id="more" hidden>더 보기</button>
+</main>
+<style>
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;align-items:end;height:130px;margin-top:6px}
+.days div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;line-height:18px;color:var(--sub)}
+.days i{display:block;width:100%;max-width:38px;background:#f0a02c;border-radius:6px 6px 0 0;margin-block:3px 5px}.days b{color:var(--ink)}
+.lvb{display:grid;grid-template-columns:52px minmax(0,1fr) 60px;gap:12px;align-items:center;min-height:36px;font-size:15px}
+.set{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.seg{display:flex;background:var(--card);border-radius:12px;padding:3px}.seg{flex:none}.seg button{white-space:nowrap;min-width:52px;height:44px;padding:0 10px;border-radius:9px;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center}.seg button[aria-pressed=true]{background:var(--blue);color:var(--blueink)}
+textarea{display:block;width:100%;margin-top:14px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);font-size:16px;line-height:22px;resize:none}
+nav{padding-bottom:env(safe-area-inset-bottom,0px);position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);z-index:5}
+nav div{display:grid;grid-template-columns:repeat(3,1fr);max-width:560px;margin:auto}
+nav button{height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:13px;line-height:16px;color:var(--sub);font-weight:600}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}nav button[aria-current=page]{color:var(--blue)}
+.pad{height:calc(96px + env(safe-area-inset-bottom,0px))}
+</style>
+<main id="rec" class="w pg" hidden>
+  <div class="top"><h2>기록</h2></div>
+  <section style="padding-top:10px"><h2>최근 7일 동안 푼 문제</h2><div class="days" id="days"></div></section>
+  <section class="sec"><h2>Day별로 익힌 단어</h2><div id="dbs"></div></section>
+  <section class="sec"><h2>설정</h2><div class="set"><span>한 번에 할 단어</span><div class="seg" id="size"></div></div><p class="sub" id="sync" style="margin-top:4px"></p></section>
+  <section class="sec"><h2>기록 옮기기</h2><p class="sub" style="margin-top:0">다른 곳에서 쓰던 기록을 이어서 쓸 수 있어요. 한쪽에서 복사하고, 다른 쪽에 붙여 넣으세요. 이미 있는 기록은 지워지지 않고 합쳐져요.</p>
+  <button class="line" id="cp">내 기록 복사하기</button><textarea id="pa" rows="2" placeholder="복사한 기록을 여기에 붙여 넣기" aria-label="기록 붙여 넣기"></textarea><button class="line" id="im">붙여 넣은 기록 합치기</button><p class="sub" id="cm" role="status"></p></section>
+</main>
+<div class="pad"></div>
+<nav aria-label="메뉴"><div>
+<button data-t="home"><svg viewBox="0 0 24 24"><path d="M4.500 4.500h15v15h-15zM12 8.500l3.500 3.500-3.500 3.500L8.500 12z"/></svg>학습</button>
+<button data-t="words"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/></svg>단어장</button>
+<button data-t="rec"><svg viewBox="0 0 24 24"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>기록</button></div></nav>
+<style>
+#play{position:fixed;inset:0;background:var(--bg);z-index:10;display:flex;flex-direction:column}
+.ph{flex:none;padding-top:calc(10px + env(safe-area-inset-top,0px));width:100%}
+.pt{display:grid;grid-template-columns:44px minmax(0,1fr) 52px;align-items:center;gap:12px;height:44px}.pt>span{text-align:right;font-size:14px;color:var(--sub);white-space:nowrap}
+.x{width:44px;height:44px;display:flex;align-items:center;justify-content:center;margin-left:-10px}.x svg{width:24px;height:24px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+#body{flex:1;overflow-y:auto;padding-block:16px 24px}
+#foot{flex:none;padding-block:10px calc(16px + env(safe-area-inset-bottom,0px));width:100%;background:var(--bg)}
+.ask{text-align:center;font-weight:600;margin:0 0 14px;font-size:16px;line-height:24px}
+.qc{background:var(--card);border-radius:18px;padding:20px 18px;text-align:center}
+.tag{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:13px;font-size:13px;line-height:18px;font-weight:600;background:var(--bluebg);color:var(--blue)}
+.hw{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:10px}
+.hw .es{font-size:36px;line-height:44px;font-weight:800}.hw b{font-size:27px;line-height:38px;font-weight:800}
+.hw .lg{font-size:23px;line-height:32px}
+.hw:has(.sp){padding-left:44px}
+.qc .sub{margin-top:6px}
+.sp{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;color:var(--blue);flex:none}.sp svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.opts{display:grid;gap:10px;margin-top:14px}
+.opts button{min-height:54px;border-radius:14px;border:1.5px solid var(--line);padding:9px 18px;text-align:left;font-size:17px;line-height:26px;display:flex;align-items:center}
+.opts.e button{font-family:var(--es);font-size:21px;line-height:30px;font-weight:700}
+.opts .ok{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}.opts .no{background:var(--nobg);border-color:var(--no);color:var(--no)}
+form{margin-top:14px}
+#ans{display:block;width:100%;height:58px;border-radius:14px;border:2px solid var(--line);background:var(--bg);padding:0 16px;font-family:var(--es);font-size:23px;line-height:30px;font-weight:700;text-align:center}
+#ans:focus{outline:0;border-color:var(--blue)}#ans::placeholder{font:400 16px/30px "Pretendard Variable",Pretendard,sans-serif;color:var(--sub)}
+.msg{min-height:22px;margin:8px 0;text-align:center;font-size:15px;line-height:22px;color:var(--sub)}
+.cmp{border-radius:14px;padding:12px 16px;text-align:center;margin-top:10px}.cmp span{display:block;font-size:13px;line-height:18px;font-weight:600}.cmp .es{display:block;font-size:25px;line-height:34px;font-weight:700;margin-top:2px;color:var(--ink)}
+.cmp.r{background:var(--okbg)}.cmp.r span{color:var(--ok)}.cmp.f{background:var(--nobg)}.cmp.f span{color:var(--no)}
+.cmp mark{background:none;color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}.cmp.r mark{color:var(--ok)}.cmp.f mark{color:var(--no)}
+.exb{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);text-align:left}
+.exb .es{font-size:21px;line-height:29px;font-weight:500;margin:0}.exb .es mark{background:none;color:var(--blue);font-weight:800}.exb p{margin:4px 0 0;font-size:15px;line-height:22px;color:var(--sub)}.exb .sp{margin-right:-10px;justify-self:end}
+.res{text-align:center;font-weight:700;margin:0 0 10px;line-height:24px}.res.ok{color:var(--ok)}.res.no{color:var(--no)}
+.dt{display:flex;justify-content:space-between;align-items:center;height:44px}
+.cw{text-align:center;padding-block:36px 30px}.cw .es{display:block;font-size:44px;line-height:54px;font-weight:800}.cw .sp{margin-top:8px}
+.mean{font-size:26px;line-height:36px;font-weight:800;text-align:center;padding-block:22px;margin:0;border-top:1px solid var(--line)}
+.nt{margin:0;padding-bottom:22px;text-align:center;font-size:15px;line-height:22px;color:var(--sub)}.mean:has(+.nt){padding-bottom:4px}
+.dc .exb{margin-top:0;padding-top:20px}
+.two{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px}.two .line{margin:0;min-height:54px}
+.fin{text-align:center;padding-top:20px}.fin .tile{width:148px;height:152px;margin:0 auto 26px}.fin h2{font-size:26px;line-height:36px;margin:0}
+.fl{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:50px;padding-block:8px;border-top:1px solid var(--line);text-align:left}.fl .es{font-size:20px;line-height:27px;font-weight:700}.fl span:last-child{text-align:right}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(520px,100vw - 24px);max-height:88dvh;border-radius:20px}dialog::backdrop{background:#0009}.dlg{padding:14px 20px 20px}
+.err{color:var(--no)}
+</style>
+<div id="play" hidden>
+  <div class="ph"><div class="w pt"><button class="x" id="close" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="bar"><i id="pb"></i></div><span id="pn"></span></div></div>
+  <div id="body"><div class="w" id="stage"></div></div>
+  <div id="foot"><div class="w" id="fw"></div></div>
+</div>
+<dialog id="dlg"><div class="dlg" id="dl"></div></dialog>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

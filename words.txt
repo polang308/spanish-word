@@ -1,0 +1,251 @@
+Day | 스페인어 | 뜻 | 예문 | 예문 해석
+1 | hablar | 말하다 | Yo hablo coreano. | 나는 한국어를 해요.
+1 | estudiar | 공부하다 | Tú estudias inglés. | 너는 영어를 공부해.
+1 | trabajar | 일하다 | Ella trabaja en Seúl. | 그녀는 서울에서 일해요.
+1 | cantar | 노래하다 | Nosotros cantamos en el club. | 우리는 동아리에서 노래해요.
+1 | bailar | 춤추다 | Bailamos mucho. | 우리는 춤을 많이 춰요.
+1 | cocinar | 요리하다 | Vosotros cocináis muy bien. | 너희는 요리를 아주 잘해.
+1 | escuchar | 듣다 | Ellos escuchan música. | 그들은 음악을 들어요.
+1 | tomar | 마시다, 타다 | Yo tomo café todos los días. | 나는 매일 커피를 마셔요.
+1 | comprar | 사다 | Mis amigos y yo compramos un libro. | 내 친구들과 나는 책을 한 권 사요.
+1 | necesitar | 필요하다 | Necesitas un café. | 너는 커피가 필요해.
+1 | el coreano | 한국어 | Yo hablo coreano. | 나는 한국어를 해요.
+1 | el inglés | 영어 | Ella habla inglés. | 그녀는 영어를 해요.
+1 | el español | 스페인어 | Nosotros hablamos español. | 우리는 스페인어를 해요.
+1 | el francés | 프랑스어 | ¿Hablas francés? | 너는 프랑스어를 하니?
+1 | el japonés | 일본어 | Ella no habla japonés. | 그녀는 일본어를 못 해요.
+1 | el alemán | 독일어 | No hablo alemán. | 나는 독일어를 못 해요.
+1 | la música | 음악 | Ellos escuchan música. | 그들은 음악을 들어요.
+1 | el café | 커피 | Necesitas un café. | 너는 커피가 필요해.
+1 | el libro | 책 | Mis amigos y yo compramos un libro. | 내 친구들과 나는 책을 한 권 사요.
+1 | muy bien | 아주 잘 | Usted cocina muy bien. | 당신은 요리를 아주 잘하시네요.
+1 | todos los días | 매일 | Yo tomo café todos los días. | 나는 매일 커피를 마셔요.
+1 | en | ~에서 | Ella trabaja en Seúl. | 그녀는 서울에서 일해요.
+2 | comer | 먹다 | Yo como pan. | 나는 빵을 먹어요.
+2 | beber | 마시다 | Tú bebes agua. | 너는 물을 마셔.
+2 | leer | 읽다 | Ella lee un libro. | 그녀는 책을 읽어요.
+2 | aprender | 배우다 | Ellas aprenden español. | 그녀들은 스페인어를 배워요.
+2 | comprender | 이해하다 | Ellos comprenden inglés. | 그들은 영어를 이해해요.
+2 | correr | 달리다 | Usted corre muy rápido. | 당신은 아주 빨리 달려요.
+2 | vender | 팔다 | Ellos venden pan. | 그들은 빵을 팔아요.
+2 | vivir | 살다 | Nosotros vivimos en Seúl. | 우리는 서울에 살아요.
+2 | escribir | 쓰다 | Vosotros escribís una carta. | 너희는 편지를 써.
+2 | abrir | 열다 | Vosotros abrís la ventana. | 너희는 창문을 열어.
+2 | recibir | 받다 | Ellas no reciben correo. | 그녀들은 이메일을 받지 않아요.
+2 | compartir | 나누다, 공유하다 | Compartimos el pan. | 우리는 빵을 나눠 먹어요.
+2 | subir | 올라가다 | Subo a casa. | 나는 집으로 올라가요.
+2 | el pan | 빵 | Yo como pan. | 나는 빵을 먹어요.
+2 | el agua | 물 | Tú bebes agua. | 너는 물을 마셔.
+2 | la carta | 편지 | Vosotros escribís una carta. | 너희는 편지를 써.
+2 | el correo | 이메일, 우편 | Ellas no reciben correo. | 그녀들은 이메일을 받지 않아요.
+2 | el periódico | 신문 | ¿Vosotros leéis el periódico a veces? | 너희는 가끔 신문을 읽니?
+2 | la ventana | 창문 | Vosotros abrís la ventana. | 너희는 창문을 열어.
+2 | la ciudad | 도시 | Vivimos en la ciudad. | 우리는 도시에 살아요.
+2 | siempre | 항상 | Siempre bebo agua. | 나는 항상 물을 마셔요.
+2 | a veces | 가끔 | ¿Vosotros leéis el periódico a veces? | 너희는 가끔 신문을 읽니?
+3 | el día | 날, 하루 | Trabajo todos los días. | 나는 매일 일해요.
+3 | la noche | 밤 | Leo un libro por la noche. | 나는 밤에 책을 읽어요.
+3 | la casa | 집 | La casa es grande. | 그 집은 커요.
+3 | la clase | 수업, 교실 | La clase es difícil. | 그 수업은 어려워요.
+3 | la mesa | 탁자, 책상 | Hay tres libros en la mesa. | 탁자 위에 책이 세 권 있어요.
+3 | el coche | 자동차 | Mis padres tienen un coche. | 부모님은 차가 있어요.
+3 | el mapa | 지도 | Necesito un mapa. | 나는 지도가 필요해요.
+3 | el profesor | 선생님(남) | Juan es mi profesor. | 후안은 내 선생님이에요.
+3 | la profesora | 선생님(여) | La profesora es muy simpática. | 그 선생님은 아주 친절해요.
+3 | el/la estudiante | 학생 | Somos estudiantes. | 우리는 학생이에요.
+3 | el hombre | 남자 | ¿Quiénes son los hombres? | 그 남자들은 누구예요?
+3 | la mujer | 여자 | La mujer lee un libro. | 그 여자는 책을 읽어요.
+3 | el niño | 남자아이 | El niño lee un libro. | 그 남자아이는 책을 읽어요.
+3 | la niña | 여자아이 | La niña canta una canción. | 그 여자아이는 노래를 한 곡 불러요.
+3 | el amigo / la amiga | 친구 | Mi amiga es simpática. | 내 친구는 친절해요.
+3 | la canción | 노래 | La niña canta una canción. | 그 여자아이는 노래를 한 곡 불러요.
+3 | la universidad | 대학교 | Aprendemos español en la universidad. | 우리는 대학교에서 스페인어를 배워요.
+3 | el problema | 문제 | No hay problema. | 문제없어요.
+3 | la mano | 손 | La mano es pequeña. | 그 손은 작아요.
+3 | el lápiz | 연필 | Hay dos lápices en la mesa. | 탁자 위에 연필이 두 자루 있어요.
+3 | la leche | 우유 | Bebo leche todos los días. | 나는 매일 우유를 마셔요.
+3 | el mar | 바다 | El mar es grande. | 바다는 커요.
+4 | ser | ~이다 | Soy Hayeon. | 나는 하연이에요.
+4 | alto / alta | 키가 큰 | Juan y María son altos. | 후안과 마리아는 키가 커요.
+4 | bajo / baja | 키가 작은 | Mi hermana es baja. | 우리 언니는 키가 작아요.
+4 | simpático / a | 친절한, 호감 가는 | Juan es muy simpático. | 후안은 아주 친절해요.
+4 | guapo / guapa | 잘생긴, 예쁜 | Ella es guapa. | 그녀는 예뻐요.
+4 | pequeño / a | 작은 | La casa es pequeña. | 그 집은 작아요.
+4 | nuevo / nueva | 새로운 | El coche es nuevo. | 그 차는 새 차예요.
+4 | bueno / buena | 좋은 | El café es bueno. | 그 커피는 좋아요.
+4 | inteligente | 똑똑한 | Ana es inteligente. | 아나는 똑똑해요.
+4 | amable | 상냥한 | Los profesores son amables. | 선생님들은 상냥해요.
+4 | interesante | 흥미로운 | Los libros son interesantes. | 그 책들은 흥미로워요.
+4 | grande | 큰 | Las casas son grandes. | 그 집들은 커요.
+4 | joven | 젊은 | Las profesoras son jóvenes. | 그 선생님들은 젊어요.
+4 | difícil | 어려운 | La clase es difícil. | 그 수업은 어려워요.
+4 | fácil | 쉬운 | Las clases son fáciles. | 그 수업들은 쉬워요.
+4 | coreano / coreana | 한국인 | Soy coreana. | 나는 한국인이에요.
+4 | español / española | 스페인인 | Ana es española. | 아나는 스페인 사람이에요.
+4 | inglés / inglesa | 영국인 | Mis amigas son inglesas. | 내 친구들은 영국인이에요.
+4 | chino / china | 중국인 | Él es chino. | 그는 중국인이에요.
+4 | el médico / la médica | 의사 | Ella es médica. | 그녀는 의사예요.
+4 | el enfermero / la enfermera | 간호사 | Mi madre es enfermera. | 우리 엄마는 간호사예요.
+5 | estar | 있다, ~한 상태다 | Estamos en casa. | 우리는 집에 있어요.
+5 | cansado / a | 피곤한 | Hoy estoy cansada. | 나는 오늘 피곤해요.
+5 | contento / a | 기쁜 | Ellas están contentas. | 그녀들은 기뻐요.
+5 | triste | 슬픈 | Las niñas están tristes. | 그 여자아이들은 슬퍼요.
+5 | enfermo / a | 아픈 | Mi madre está enferma hoy. | 우리 엄마는 오늘 아파요.
+5 | ocupado / a | 바쁜 | Estoy muy ocupada hoy. | 나는 오늘 아주 바빠요.
+5 | nervioso / a | 긴장한 | Estoy nerviosa. | 나는 긴장돼요.
+5 | enojado / a | 화난 | Él está enojado. | 그는 화가 났어요.
+5 | tranquilo / a | 차분한 | Ana está tranquila. | 아나는 차분해요.
+5 | aburrido / a | 지루한 | Él está aburrido. | 그는 (지금) 지루해해요.
+5 | listo / a | 똑똑한 / 준비된 | Ana está lista. | 아나는 준비됐어요.
+5 | bien | 잘, 괜찮은 | ¿Cómo estás? — Estoy bien. | 어떻게 지내? — 잘 지내.
+5 | mal | 나쁘게, 안 좋은 | Hoy estoy mal. | 나 오늘 안 좋아.
+5 | la biblioteca | 도서관 | Estoy en la biblioteca. | 나는 도서관에 있어요.
+5 | el hospital | 병원 | El hospital está allí. | 그 병원은 저기 있어요.
+5 | en casa | 집에 | Estoy en casa. | 나는 집에 있어요.
+5 | aquí | 여기 | Estoy aquí. | 나는 여기 있어요.
+5 | allí | 저기 | El hospital está allí. | 그 병원은 저기 있어요.
+5 | hoy | 오늘 | Hoy estoy cansada. | 나는 오늘 피곤해요.
+5 | pero | 그런데, 하지만 | Él es médico, pero hoy está enfermo. | 그는 의사예요. 그런데 오늘은 아파요.
+6 | hay | ~이 있다 | Hay un libro en la mesa. | 탁자 위에 책이 한 권 있어요.
+6 | la silla | 의자 | En mi casa hay cuatro sillas. | 우리 집에는 의자가 네 개 있어요.
+6 | la cama | 침대 | En mi casa hay dos camas. | 우리 집에는 침대가 두 개 있어요.
+6 | la puerta | 문 | Abro la puerta. | 나는 문을 열어요.
+6 | la cocina | 부엌 | La cocina es pequeña. | 부엌은 작아요.
+6 | el baño | 화장실 | ¿Hay un baño aquí? | 여기 화장실 있어요?
+6 | el parque | 공원 | Hay un parque cerca de mi casa. | 우리 집 근처에 공원이 하나 있어요.
+6 | la tienda | 가게 | Hay una tienda en mi calle. | 우리 동네 길에 가게가 하나 있어요.
+6 | el restaurante | 식당 | ¿Hay un restaurante cerca? | 근처에 식당이 있나요?
+6 | el banco | 은행 | El banco está allí. | 은행은 저기 있어요.
+6 | la calle | 거리, 길 | Hay una tienda en mi calle. | 우리 동네 길에 가게가 하나 있어요.
+6 | cerca (de) | (~의) 근처에 | Hay un parque cerca de mi casa. | 우리 집 근처에 공원이 하나 있어요.
+6 | cero | 0 | El número es cero. | 그 숫자는 0이에요.
+6 | uno | 1 | Hay un libro en la mesa. | 탁자 위에 책이 1권 있어요. (uno → un)
+6 | dos | 2 | Hay dos sillas. | 의자가 2개 있어요.
+6 | tres | 3 | Hay tres lápices. | 연필이 3자루 있어요.
+6 | cuatro | 4 | Hay cuatro libros. | 책이 4권 있어요.
+6 | cinco | 5 | Hay cinco estudiantes. | 학생이 5명 있어요.
+6 | seis | 6 | Hay seis sillas. | 의자가 6개 있어요.
+6 | siete | 7 | Hay siete lápices. | 연필이 7자루 있어요.
+6 | ocho | 8 | Hay ocho libros. | 책이 8권 있어요.
+6 | nueve | 9 | Hay nueve estudiantes. | 학생이 9명 있어요.
+6 | diez | 10 | Hay diez sillas. | 의자가 10개 있어요.
+6 | once | 11 | Hay once lápices. | 연필이 11자루 있어요.
+6 | doce | 12 | Hay doce libros. | 책이 12권 있어요.
+6 | trece | 13 | Hay trece estudiantes. | 학생이 13명 있어요.
+6 | catorce | 14 | Hay catorce sillas. | 의자가 14개 있어요.
+6 | quince | 15 | Hay quince lápices. | 연필이 15자루 있어요.
+6 | dieciséis | 16 | Hay dieciséis libros. | 책이 16권 있어요.
+6 | diecisiete | 17 | Hay diecisiete estudiantes. | 학생이 17명 있어요.
+6 | dieciocho | 18 | Hay dieciocho sillas. | 의자가 18개 있어요.
+6 | diecinueve | 19 | Hay diecinueve lápices. | 연필이 19자루 있어요.
+6 | veinte | 20 | Hay veinte libros. | 책이 20권 있어요.
+6 | veintiuno | 21 | Hay veintiún libros. | 책이 21권 있어요. (명사 앞에서 veintiún)
+6 | veintidós | 22 | Hay veintidós sillas. | 의자가 22개 있어요.
+6 | veintitrés | 23 | Hay veintitrés lápices. | 연필이 23자루 있어요.
+6 | veinticuatro | 24 | Hay veinticuatro libros. | 책이 24권 있어요.
+6 | veinticinco | 25 | Hay veinticinco estudiantes. | 학생이 25명 있어요.
+6 | veintiséis | 26 | Hay veintiséis sillas. | 의자가 26개 있어요.
+6 | veintisiete | 27 | Hay veintisiete lápices. | 연필이 27자루 있어요.
+6 | veintiocho | 28 | Hay veintiocho libros. | 책이 28권 있어요.
+6 | veintinueve | 29 | Hay veintinueve estudiantes. | 학생이 29명 있어요.
+6 | treinta | 30 | Hay treinta sillas. | 의자가 30개 있어요.
+6 | cuarenta | 40 | Hay cuarenta lápices. | 연필이 40자루 있어요.
+6 | cincuenta | 50 | Hay cincuenta libros. | 책이 50권 있어요.
+6 | sesenta | 60 | Hay sesenta estudiantes. | 학생이 60명 있어요.
+6 | setenta | 70 | Hay setenta sillas. | 의자가 70개 있어요.
+6 | ochenta | 80 | Hay ochenta lápices. | 연필이 80자루 있어요.
+6 | noventa | 90 | Hay noventa libros. | 책이 90권 있어요.
+6 | cien | 100 | Hay cien estudiantes. | 학생이 100명 있어요.
+7 | qué | 무엇 | ¿Qué estudias? — Estudio español. | 뭐 공부해? — 스페인어 공부해.
+7 | quién / quiénes | 누구 | ¿Quién es ella? — Es mi hermana. | 그녀는 누구야? — 내 언니야.
+7 | dónde | 어디 | ¿Dónde vives? — Vivo en Seúl. | 어디 살아? — 서울에 살아.
+7 | cuándo | 언제 | ¿Cuándo estudias? — Estudio hoy. | 언제 공부해? — 오늘 공부해.
+7 | cómo | 어떻게, 어떤 | ¿Cómo estás? — Estoy bien. | 어떻게 지내? — 잘 지내.
+7 | por qué | 왜 | ¿Por qué estás triste? — Porque estoy enferma. | 왜 슬퍼? — 아파서.
+7 | cuánto / cuánta / cuántos / cuántas | 얼마나, 몇 | ¿Cuántos libros hay? — Hay tres. | 책이 몇 권 있어? — 세 권 있어.
+7 | porque | 왜냐하면 | Estoy triste porque estoy enferma. | 나는 아파서 슬퍼요.
+7 | mi | 나의 | Mi madre es enfermera. | 우리 엄마는 간호사예요.
+7 | tu | 너의 | Necesito tu número. | 네 번호가 필요해.
+7 | el padre | 아빠 | Mi padre es médico. | 우리 아빠는 의사예요.
+7 | la madre | 엄마 | Mi madre es enfermera. | 우리 엄마는 간호사예요.
+7 | el hermano | 형제 | Mi hermano estudia inglés. | 우리 형(오빠)은 영어를 공부해요.
+7 | la hermana | 자매 | ¿Quién es ella? — Es mi hermana. | 그녀는 누구야? — 내 언니야.
+7 | los padres | 부모님 | Mis padres viven en Busan. | 우리 부모님은 부산에 살아요.
+7 | el nombre | 이름 | Mi nombre es Hayeon. | 내 이름은 하연이에요.
+7 | el número | 번호, 숫자 | Necesito tu número. | 네 번호가 필요해.
+7 | el teléfono | 전화 | ¿Dónde está el teléfono? | 전화는 어디 있어요?
+7 | el jardín | 정원 | En mi casa no hay jardín. | 우리 집에는 정원이 없어요.
+7 | la fiesta | 파티 | ¿Cuándo es la fiesta? | 파티는 언제야?
+8 | tener | 가지고 있다 | Tengo un perro. | 나는 개가 한 마리 있어요.
+8 | tener que | ~해야 한다 | Tengo que estudiar. | 나는 공부해야 해요.
+8 | el año | 해, 년, (나이) 살 | Tengo veinte años. | 나는 스무 살이에요.
+8 | el hijo | 아들 | Ana tiene un hijo. | 아나는 아들이 하나 있어요.
+8 | la hija | 딸 | Ana tiene una hija. | 아나는 딸이 하나 있어요.
+8 | los hijos | 자녀들 | Ella tiene dos hijos. | 그녀는 아이가 둘이에요.
+8 | el abuelo | 할아버지 | Mi abuelo es amable. | 우리 할아버지는 상냥해요.
+8 | la abuela | 할머니 | Mi abuela es amable. | 우리 할머니는 상냥해요.
+8 | los abuelos | 조부모님 | Mis abuelos viven en Busan. | 우리 조부모님은 부산에 살아요.
+8 | el tío | 삼촌 | Mi tío tiene un gato. | 우리 삼촌은 고양이가 한 마리 있어요.
+8 | la tía | 이모·고모 | Mi tía tiene un gato. | 우리 이모는 고양이가 한 마리 있어요.
+8 | la familia | 가족 | Mi familia es grande. | 우리 가족은 대가족이에요.
+8 | el perro | 개 | Tengo un perro. | 나는 개가 한 마리 있어요.
+8 | el gato | 고양이 | Mi madre tiene un gato. | 우리 엄마는 고양이가 한 마리 있어요.
+8 | el examen | 시험 | Tenemos un examen hoy. | 우리는 오늘 시험이 있어요.
+8 | la tarea | 숙제 | ¿Tenéis tarea? | 너희 숙제 있어?
+8 | el hambre | 배고픔 | Tengo hambre. | 나는 배고파요.
+8 | la sed | 목마름 | Tengo sed. | 나는 목말라요.
+8 | el sueño | 졸림, 꿈 | Tengo sueño. | 나는 졸려요.
+8 | el frío | 추위 | Tengo frío. | 나는 추워요.
+8 | el calor | 더위 | Tengo calor. | 나는 더워요.
+9 | ir | 가다 | Voy a la universidad. | 나는 대학교에 가요.
+9 | hacer | 하다, 만들다 | ¿Qué vas a hacer mañana? | 내일 뭐 할 거야?
+9 | ver | 보다 | Esta noche vamos a ver una película. | 오늘 밤 우리는 영화를 볼 거예요.
+9 | adónde | 어디로 | ¿Adónde vas? | 너 어디 가?
+9 | a | ~로 | Voy a la universidad. | 나는 대학교에 가요.
+9 | al | a + el | Voy al parque. | 나는 공원에 가요.
+9 | de | ~의 | Es el coche de Ana. | 아나의 차예요.
+9 | del | de + el | Es el coche del profesor. | 선생님의 차예요.
+9 | el cine | 영화관 | Ana va al cine. | 아나는 영화관에 가요.
+9 | la película | 영화 | Esta noche vamos a ver una película. | 오늘 밤 우리는 영화를 볼 거예요.
+9 | la playa | 해변 | Vamos a la playa. | 우리는 해변에 가요.
+9 | el supermercado | 슈퍼마켓 | Vosotros vais al supermercado. | 너희는 슈퍼마켓에 가.
+9 | el centro | 시내, 중심 | Mis padres van al centro. | 부모님은 시내에 가요.
+9 | a casa | 집으로 | Ellos van a casa. | 그들은 집에 가요.
+9 | mañana | 내일 | Voy a estudiar mañana. | 나는 내일 공부할 거예요.
+9 | esta noche | 오늘 밤 | Esta noche vamos a ver una película. | 오늘 밤 우리는 영화를 볼 거예요.
+9 | el fin de semana | 주말 | ¿Adónde vas el fin de semana? | 너 주말에 어디 가?
+9 | ahora | 지금 | Ahora voy a casa. | 나는 지금 집에 가요.
+9 | la escuela | 학교 | Los niños están en la escuela. | 아이들은 학교에 있어요.
+9 | el trabajo | 일, 직장 | Voy al trabajo. | 나는 직장에 가요.
+11 | querer | 원하다, 사랑하다 | Quiero ir a España. | 나는 스페인에 가고 싶어요.
+11 | pensar | 생각하다 | Pienso estudiar mañana. | 나는 내일 공부할 생각이에요.
+11 | preferir | 더 좋아하다 | ¿Prefieres café o té? | 커피가 좋아, 차가 좋아?
+11 | empezar | 시작하다 | Empezamos a estudiar español. | 우리는 스페인어를 공부하기 시작해요.
+11 | entender | 이해하다 | No entiendo la pregunta. | 나는 그 질문을 이해 못 해요.
+11 | cerrar | 닫다 | Mis padres cierran la tienda. | 부모님은 가게를 닫아요.
+11 | perder | 잃어버리다 (e → ie) | Siempre pierdo mi lápiz. | 나는 항상 연필을 잃어버려요.
+11 | el té | 차 | Quiero un té. | 차 한 잔 주세요.
+11 | el viaje | 여행 | Pienso ir de viaje. | 나는 여행을 갈 생각이에요.
+11 | España | 스페인 | Quiero ir a España. | 나는 스페인에 가고 싶어요.
+11 | el idioma | 언어 (-a지만 남성) | Quiero aprender más idiomas. | 나는 더 많은 언어를 배우고 싶어요.
+11 | la verdad | 사실, 진실 | Es la verdad. | 그게 사실이에요.
+11 | la pregunta | 질문 | No entiendo la pregunta. | 나는 그 질문을 이해 못 해요.
+11 | la respuesta | 대답 | La respuesta es fácil. | 그 대답은 쉬워요.
+11 | o | 또는 | ¿Prefieres café o té? | 커피가 좋아, 차가 좋아?
+11 | más | 더 | Quiero aprender más idiomas. | 나는 더 많은 언어를 배우고 싶어요.
+11 | nunca | 절대 ~않다 | Nunca bebo café. | 나는 절대 커피를 안 마셔요.
+12 | poder (o → ue) | 할 수 있다 | No puedo ir hoy. | 나는 오늘 못 가요.
+12 | dormir (o → ue) | 자다 | Duermo mucho el fin de semana. | 나는 주말에 많이 자요.
+12 | volver (o → ue) | 돌아가다, 돌아오다 | Mi padre vuelve a casa tarde. | 우리 아빠는 집에 늦게 돌아와요.
+12 | encontrar (o → ue) | 찾다, 발견하다 | No encuentro la llave. | 열쇠를 못 찾겠어요.
+12 | costar (o → ue) | (값이) ~이다 | ¿Cuánto cuesta el libro? | 그 책은 얼마예요?
+12 | jugar (u → ue) | 놀다, 운동하다 | Ellos juegan al fútbol. | 그들은 축구를 해요.
+12 | pedir (e → i) | 주문하다, 부탁하다 | Nosotros pedimos dos cafés. | 우리는 커피 두 잔을 주문해요.
+12 | repetir (e → i) | 반복하다 | ¿Puedes repetir? | 다시 말해 줄래?
+12 | servir (e → i) | 제공하다 | ¿Sirven café aquí? | 여기서 커피 파나요?
+12 | la cuenta | 계산서 | Pedimos la cuenta. | 우리는 계산서를 달라고 해요.
+12 | el dinero | 돈 | No tengo dinero. | 나는 돈이 없어요.
+12 | la llave | 열쇠 | No encuentro la llave. | 열쇠를 못 찾겠어요.
+12 | el fútbol | 축구 | Ellos juegan al fútbol. | 그들은 축구를 해요.
+12 | temprano | 일찍 | No puedo dormir temprano. | 나는 일찍 못 자요.
+12 | tarde | 늦게 | Mi padre vuelve a casa tarde. | 우리 아빠는 집에 늦게 돌아와요.
