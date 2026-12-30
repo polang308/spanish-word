@@ -203,7 +203,7 @@ async function boot(){try{const r=await fetch('words.txt',{cache:'no-cache'});if
 
 /* ---------- 웹앱: 켤 때마다 최신으로 ---------- */
 // 앱을 고쳐 올릴 때는 version.json의 v와 이 V를 같은 새 값으로 바꾼다. 단어(words.txt)만 바뀔 때는 안 바꿔도 된다
-const V='1230-a',WEB=/\.github\.io$/.test(location.hostname)||/[?&]web/.test(location.search);
+const V='1230-b',WEB=/\.github\.io$/.test(location.hostname)||/[?&]web/.test(location.search);
 function web(){let last=0,want='';
   const idle=()=>$('play').hidden&&!$('dlg').open,go=()=>{if(want&&idle()&&!document.hidden){let t='';try{t=sessionStorage.getItem('es-v')}catch{}if(t===want)return;try{sessionStorage.setItem('es-v',want)}catch{}location.reload()}};
   const look=async()=>{if(document.hidden||Date.now()-last<5000)return;last=Date.now();
