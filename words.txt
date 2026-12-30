@@ -249,3 +249,19 @@ Day | 스페인어 | 뜻 | 예문 | 예문 해석
 12 | el fútbol | 축구 | Ellos juegan al fútbol. | 그들은 축구를 해요.
 12 | temprano | 일찍 | No puedo dormir temprano. | 나는 일찍 못 자요.
 12 | tarde | 늦게 | Mi padre vuelve a casa tarde. | 우리 아빠는 집에 늦게 돌아와요.
+13 | salir (yo salgo) | 나가다 | Salgo de casa temprano. | 나는 일찍 집에서 나가요.
+13 | poner (yo pongo) | 놓다, 두다 | Yo pongo el libro en la mesa. | 나는 책을 탁자 위에 놓아요.
+13 | traer (yo traigo) | 가져오다 | Yo traigo un regalo. | 나는 선물을 하나 가져와요.
+13 | dar (yo doy) | 주다 | Doy un regalo a mi madre. | 나는 엄마에게 선물을 줘요.
+13 | saber (yo sé) | (사실·방법을) 알다 | Sé cocinar. | 나는 요리할 줄 알아요.
+13 | conocer (yo conozco) | (사람·장소를) 알다 | Conozco a Ana. | 나는 아나를 알아요.
+13 | la persona | 사람 | Ana es una persona amable. | 아나는 상냥한 사람이에요.
+13 | el regalo | 선물 | Yo traigo un regalo. | 나는 선물을 하나 가져와요.
+13 | la foto | 사진 (-o지만 여성) | Pongo la foto en la mesa. | 나는 사진을 탁자 위에 둬요.
+13 | la mochila | 가방 | Pongo el libro en la mochila. | 나는 책을 가방에 넣어요.
+13 | nadar | 수영하다 | ¿Sabes nadar? | 너 수영할 줄 알아?
+13 | hacer ejercicio | 운동하다 | Hago ejercicio el fin de semana. | 나는 주말에 운동을 해요.
+13 | salir de casa | 집에서 나가다 | Salgo de casa temprano. | 나는 일찍 집에서 나가요.
+13 | la comida | 음식 | La comida es buena. | 그 음식은 맛있어요.
+13 | el ejercicio | 운동 | El ejercicio es bueno. | 운동은 좋아요.
+13 | Madrid | 마드리드 | Conozco Madrid. | 나는 마드리드에 가 봤어요.
