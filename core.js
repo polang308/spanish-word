@@ -5,8 +5,8 @@ const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1
 const bare=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const norm=s=>s.normalize('NFC').toLowerCase().replace(/[¿?¡!.,;:"'’]/g,' ').replace(/\s*\/\s*/g,'/').replace(/\s+/g,' ').trim();
 
-// "poder (o → ue)", "언어 (-a지만 남성)"처럼 괄호에 적힌 설명은 답이나 뜻이 아니라 메모로 따로 둔다
-const NOTE=/\s*\(([^)]*→[^)]*)\)/,KNOTE=/\s*\(([^)]*[a-záéíóúüñ][^)]*)\)/i;
+// "poder (o → ue)", "dar (yo doy)", "언어 (-a지만 남성)"처럼 괄호에 적힌 설명은 답이나 뜻이 아니라 메모로 따로 둔다
+const NOTE=/\s*\(([^)]*→[^)]*|yo\s[^)]*)\)/i,KNOTE=/\s*\(([^)]*[a-záéíóúüñ][^)]*)\)/i;
 // "simpático / a" → 여성형까지 다 적은 꼴로
 function fem(m){return /o$/.test(m)?m.slice(0,-1)+'a':bare(m)+'a'}
 function split(es0){
@@ -46,7 +46,8 @@ function make(d,es,ko0,ex,tr){const s=split(es),kn=ko0.match(KNOTE),note=[es.mat
 
 // 예문에서 그 단어(활용한 모양 포함)를 찾는다. 못 찾으면 null
 const IRR={ir:'voy vas va vamos vais van',ser:'soy eres es somos sois son',hacer:'hago'};
-function find(es,ex,exact){if(!ex)return null;const toks=[...ex.matchAll(/[a-zñáéíóúü]+/gi)],low=t=>bare(t[0]).toLowerCase();
+function find(es,ex,exact){if(!ex)return null;const toks=[...ex.matchAll(/[a-zñáéíóúü]+/gi)],low=t=>bare(t[0]).toLowerCase(),yo=es.match(/\(yo\s+([^)\s]+)\)/i)?.[1];
+  if(yo){const t=toks.find(t=>low(t)===bare(yo).toLowerCase());if(t)return[t.index,t.index+t[0].length]}
   for(const f of split(es).forms){const w=bare(f.replace(/^(el|la|los|las)\s+/i,'')).toLowerCase(),sp=w.indexOf(' ');
     if(sp>0){const i=bare(ex).toLowerCase().indexOf(w);if(i>=0&&bare(ex).length===ex.length)return[i,i+w.length];
       const h=find(w.slice(0,sp),ex),rest=w.slice(sp);if(h&&bare(ex.slice(h[1])).toLowerCase().startsWith(rest))return[h[0],h[1]+rest.length];continue}

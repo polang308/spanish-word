@@ -16,7 +16,7 @@ const of=d=>E.filter(e=>e.d===d),prevDay=()=>DS[DS.indexOf(M.day)-1];
 
 /* ---------- 저장 ---------- */
 // P[단어]=[단계, 다시 나올 날, 맞힘, 틀림, 저장한 때, 별표, 익힘, 연속 맞힘]
-const P={};let M={day:0,mx:0,size:10,days:{},s:{},t:{},x:[],rd:0,ts:0};
+const P={};let M={day:0,mx:0,size:10,days:{},s:{},t:{},x:[],rd:0,rw:0,ts:0};
 const LS='es1.';const lget=k=>{try{return JSON.parse(localStorage.getItem(LS+k))}catch{return null}},lset=(k,v)=>{try{localStorage.setItem(LS+k,JSON.stringify(v))}catch{}};
 let db=null,uid=null,synced=false,timer=0,busy=false;const dirty=new Set();
 const mergeP=o=>{for(const k in o||{})if(Array.isArray(o[k])&&(!P[k]||o[k][4]>P[k][4]))P[k]=o[k]};
@@ -129,7 +129,7 @@ function grade(e,ty,ok){const s=S(),k=s.k,key=e.id+ty,again=s.miss.includes(key)
       if(!ok){p[0]=0;p[1]=t+1}else if(p[1]<=t){p[0]=Math.min(p[0]+1,7);p[1]=t+GAP[p[0]]}}}
   if(k==='l'&&ty==='t'&&ok)p[6]=1;p[4]=Date.now();P[e.id]=p;saveP();
   const it=s.q.shift();s.cur=null;if(ok)s.done++;else{if(!again)s.miss.push(key);s.q.push(it)}
-  if(!s.q.length){if(k==='t')M.t[+cur.slice(1)]=t;if(k==='r')M.rd=t}saveM()}
+  if(!s.q.length){if(k==='t')M.t[+cur.slice(1)]=t;if(k==='r'){M.rd=t;M.rw=M.day}}saveM()}
 function finish(){const s=S(),k=s.k,d=+cur.slice(1)||0;
   const left=k==='l'?newL().length:k==='r'?dueL().length:0,ms=[...new Set(s.miss.map(x=>x.slice(0,-1)))].map(i=>byId.get(i)).filter(Boolean);
   delete M.s[cur];saveM();$('pb').style.width='100%';$('pn').textContent='';
@@ -148,7 +148,7 @@ function steps(){const pd=prevDay(),t=today(),out=[],run=k=>M.s[keyOf(k)]?.q?.le
   const all=of(M.day),nw=newL().length;
   if(nw){const s=run('l');out.push({k:'l',b:`Day ${M.day} 새 단어 익히기`,s:s?pr(s):nw<all.length?`${all.length}개 중 ${all.length-nw}개 익혔어요`:`단어 ${nw}개`,go:s?'이어서':'시작'})}
   else{const s=run('d');out.push({k:'d',b:`Day ${M.day} 문제 풀기`,s:s?pr(s):'단어를 다 익혔어요',dn:!s,go:s?'이어서':'시작'})}
-  const s=run('r'),d=dueL().length,dn=!s&&(M.rd===t||!d);
+  const s=run('r'),d=dueL().length,dn=!s&&(M.rd===t&&M.rw>=M.day||!d); // 복습을 마친 표시는 Day마다 따로. 새 Day가 들어오면 그날 또 할 수 있다
   if(pd)out.push({k:'r',b:'지난 단어 복습',s:s?pr(s):!d?'오늘 복습할 단어가 없어요':dn?'오늘 복습을 마쳤어요':`오늘은 ${Math.min(d,M.size)}개`,dn,off:!s&&!d,go:s?'이어서':'시작'});
   return out}
 function draw(){if(!ready)return;
@@ -203,7 +203,7 @@ async function boot(){try{const r=await fetch('words.txt',{cache:'no-cache'});if
 
 /* ---------- 웹앱: 켤 때마다 최신으로 ---------- */
 // 앱을 고쳐 올릴 때는 version.json의 v와 이 V를 같은 새 값으로 바꾼다. 단어(words.txt)만 바뀔 때는 안 바꿔도 된다
-const V='1230-b',WEB=/\.github\.io$/.test(location.hostname)||/[?&]web/.test(location.search);
+const V='0101-a',WEB=/\.github\.io$/.test(location.hostname)||/[?&]web/.test(location.search);
 function web(){let last=0,want='';
   const idle=()=>$('play').hidden&&!$('dlg').open,go=()=>{if(want&&idle()&&!document.hidden){let t='';try{t=sessionStorage.getItem('es-v')}catch{}if(t===want)return;try{sessionStorage.setItem('es-v',want)}catch{}location.reload()}};
   const look=async()=>{if(document.hidden||Date.now()-last<5000)return;last=Date.now();
