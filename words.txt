@@ -265,3 +265,18 @@ Day | 스페인어 | 뜻 | 예문 | 예문 해석
 13 | la comida | 음식 | La comida es buena. | 그 음식은 맛있어요.
 13 | el ejercicio | 운동 | El ejercicio es bueno. | 운동은 좋아요.
 13 | Madrid | 마드리드 | Conozco Madrid. | 나는 마드리드에 가 봤어요.
+14 | gustar | 좋아하다 (마음에 들다) | Me gusta el café. | 나는 커피를 좋아해요.
+14 | encantar | 아주 좋아하다 | Me encanta el chocolate. | 나는 초콜릿을 아주 좋아해요.
+14 | interesar | 관심을 끌다 | Nos interesa la ciencia. | 우리는 과학에 관심 있어요.
+14 | doler (o → ue) | 아프다 | Me duele la cabeza. | 나는 머리가 아파요.
+14 | tampoco | ~도 아니다 | A mí tampoco me gusta el té. | 나도 차를 안 좋아해요.
+14 | la cabeza | 머리 | Me duele la cabeza. | 나는 머리가 아파요.
+14 | el estómago | 배, 위 | Me duele el estómago. | 나는 배가 아파요.
+14 | la pierna | 다리 | Me duelen las piernas. | 나는 다리가 아파요.
+14 | el arte | 예술 | ¿Os gusta el arte? | 너희는 예술을 좋아하니?
+14 | el deporte | 운동, 스포츠 | Les gustan los deportes. | 그들은 스포츠를 좋아해요.
+14 | el chocolate | 초콜릿 | Me encanta el chocolate. | 나는 초콜릿을 아주 좋아해요.
+14 | la fruta | 과일 | Nos gustan las frutas. | 우리는 과일을 좋아해요.
+14 | la ciencia | 과학 | Nos interesa la ciencia. | 우리는 과학에 관심 있어요.
+14 | nada | 전혀, 아무것도 | No me gusta nada el té. | 나는 차를 전혀 안 좋아해요.
+14 | mucho | 많이, 아주 | Me gusta mucho bailar. | 나는 춤추는 걸 아주 좋아해요.
